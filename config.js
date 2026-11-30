@@ -1,4 +1,4 @@
-/* Contenido del calendario. Generado con editor.html el 26/11/2026, 15:23:49 */
+/* Contenido del calendario. Generado con editor.html el 27/11/2026, 13:15:51 */
 window.CALENDARIO = {
   "anio": 2026,
   "nombre": "Giuli",
@@ -44,18 +44,20 @@ window.CALENDARIO = {
       "n": 7,
       "tam": "1x1",
       "tono": "rosa",
-      "tipo": "invitacion",
+      "tipo": "mensaje",
       "etiqueta": "",
-      "titulo": "[Plan: cena, paseo, escapada…]",
-      "texto": "[Fecha, hora y lugar]",
+      "titulo": "AMO viajar contigo",
+      "texto": "A mi ya de por si me gusta viajar y visitar distintos sitios, pero hacerlo contigo lo sube a otro nivel completamente distinto. Me encanta pasear contigo, dormir en sitios frios, calientes, ruidosos o tranquilos, mientras sea contigo. Por muchos viajes mas mi amor!",
       "imagen": "",
       "firma": "",
       "boton": "Acepto",
       "enlace": "",
-      "adorno": "",
-      "movimiento": "",
-      "apertura": "",
-      "efecto": ""
+      "adorno": "estrella",
+      "movimiento": "flotar",
+      "apertura": "deslizar",
+      "efecto": "estrellas",
+      "objeto": "viaje",
+      "escena": "bola_nieve"
     },
     {
       "n": 15,
@@ -398,19 +400,27 @@ window.CALENDARIO = {
     {
       "n": 8,
       "tam": "2x1",
-      "tono": "rojo",
-      "tipo": "regalo",
-      "etiqueta": "",
-      "titulo": "[Pista de dónde está escondido]",
-      "texto": "",
-      "imagen": "",
+      "tono": "crema",
+      "tipo": "cancion",
+      "etiqueta": "Lo siento por mas morat",
+      "titulo": "",
+      "texto": "Ha sido uno de los mejores viajes sin duda. Yo he tenido al suerte de viajar mucho por todo el mundo con mis padres y llego un punto incluso hasta que me canse. Sin embargo, a cada sitio que vamos juntos, me acaba encantando mucho mas de lo que esperaba y creando nuevas memorias, juntos. Si no es por ti, no habria ido a Paris, y ahora no puedo esperar a volver a ir. Te amo",
+      "imagen": "fotos/paris.jpeg",
       "firma": "",
       "boton": "",
       "enlace": "",
-      "adorno": "",
-      "movimiento": "",
-      "apertura": "",
-      "efecto": ""
+      "adorno": "corazon",
+      "movimiento": "latido",
+      "apertura": "explotar",
+      "efecto": "estrellas",
+      "cancion": {
+        "titulo": "Paris",
+        "artista": "Morat",
+        "enlace": "https://open.spotify.com/track/5Yh0xm8WeoxgPneHEJSgXl?si=f9d103602f684a5c",
+        "portada": "fotos/Screenshot 2026-11-27 111827.png",
+        "audio": "audio/Morat Duki - París Video Oficial.mp3"
+      },
+      "escena": "beso"
     },
     {
       "n": 13,
