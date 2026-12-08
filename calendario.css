@@ -147,11 +147,43 @@
 .k15 .adv-num{color:#F2C46D}
 .k15 .adv-deco{background:radial-gradient(circle,#FFE6A0 1px,transparent 1.5px) 3px 5px/19px 17px;animation:adv-tw 3.2s ease-in-out infinite;animation-delay:var(--dl,0s)}
 .k15 .adv-shine::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff 1px,transparent 1.5px) 12px 11px/23px 21px;animation:adv-tw 2.4s ease-in-out infinite reverse;animation-delay:var(--dl,0s)}
+/* Terciopelo burdeos */
+.k16 .adv-leaf{background:radial-gradient(circle at 28% 22%,#7E182E 0%,#4F0C1B 58%,#330610 100%);border-color:rgba(242,196,109,.55)}
+.k16 .adv-num{color:#F5D487}.k16 .adv-leaf::after{background:#F5D487}
+.k16 .adv-deco{inset:4px;border:1px solid rgba(242,196,109,.35);border-radius:4px}
+/* Madera cálida */
+.k17 .adv-leaf{background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 9px,rgba(0,0,0,.08) 9px 11px,transparent 11px 18px),linear-gradient(160deg,#7E502F 0%,#5E381D 60%,#472813 100%);border-color:rgba(244,220,185,.35)}
+.k17 .adv-num{color:#FCE7C8}.k17 .adv-leaf::after{background:#F2C46D}
+/* Postal vintage */
+.k18 .adv-leaf{background:#F5EAD8;border:3px solid transparent;background-image:linear-gradient(#F5EAD8,#F5EAD8),repeating-linear-gradient(135deg,#C8302E 0 6px,#F5EAD8 6px 12px,#2B598A 12px 18px,#F5EAD8 18px 24px);background-origin:border-box;background-clip:padding-box,border-box;padding:8px 10px}
+.k18 .adv-num{color:#8E1D28}.k18 .adv-leaf::after{display:none}
+/* Lunares dorados */
+.k19 .adv-leaf{background:radial-gradient(circle,#F2C46D 2px,transparent 2.5px) 0 0/16px 16px,radial-gradient(circle,#F2C46D 2px,transparent 2.5px) 8px 8px/16px 16px,#153D34;border-color:rgba(242,196,109,.45)}
+.k19 .adv-num{color:#FFE7AF;text-shadow:0 1px 4px rgba(0,0,0,.45)}.k19 .adv-leaf::after{background:#F2C46D}
+/* Aurora boreal (animado) */
+.k20 .adv-leaf{background:linear-gradient(125deg,#0A1F33,#1B7D63,#5E43B8,#1D93A8,#0A1F33);background-size:260% 260%;border-color:rgba(150,245,220,.45);animation:adv-aurk 7s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.k20 .adv-num{color:#E6FFF7;text-shadow:0 1px 8px rgba(47,217,154,.45)}.k20 .adv-leaf::after{background:#9CF7DF}
+@keyframes adv-aurk{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+/* Brasas cálidas (animado) */
+.k21 .adv-leaf{background:radial-gradient(120% 85% at 50% 108%,#E86A20 0%,#782010 52%,#2A0B08 100%);border-color:rgba(255,180,90,.45)}
+.k21 .adv-num{color:#FFE0A3}.k21 .adv-leaf::after{background:#FFB347}
+.k21 .adv-deco{background:radial-gradient(circle at 50% 105%,rgba(255,160,60,.6),transparent 65%);animation:adv-flick 2.2s ease-in-out infinite;animation-delay:var(--dl,0s)}
+/* Cristal helado (animado) */
+.k22 .adv-leaf{background:linear-gradient(145deg,#E6F5FD 0%,#A6D5F0 55%,#6AAAD4 100%);border-color:rgba(255,255,255,.85)}
+.k22 .adv-num{color:#123C59}.k22 .adv-leaf::after{background:#123C59}
+.k22 .adv-shine::before{animation:adv-shine 3.8s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.k22 .adv-deco{background:linear-gradient(135deg,rgba(255,255,255,.35) 0 25%,transparent 25% 50%,rgba(255,255,255,.2) 50% 75%,transparent 75%);opacity:.7}
+/* Purpurina festiva (animado) */
+.k23 .adv-leaf{background:linear-gradient(155deg,#2B1745,#170E2B);border-color:rgba(255,190,220,.4)}
+.k23 .adv-num{color:#FFE6A3}.k23 .adv-leaf::after{background:#FF9EC2}
+.k23 .adv-deco{background:radial-gradient(circle,#FFE38E 1.3px,transparent 1.9px) 2px 4px/17px 17px,radial-gradient(circle,#4FD1C5 1.1px,transparent 1.7px) 10px 12px/21px 19px;animation:adv-tw 2.4s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.k23 .adv-shine::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#FF8FB1 1.2px,transparent 1.8px) 6px 9px/19px 21px;animation:adv-tw 2s ease-in-out infinite reverse;animation-delay:var(--dl,0s)}
 
 /* Colores de adornos y candados en aspectos claros */
 .k0 .adv-orn,.k5 .adv-orn,.k6 .adv-orn,.k10 .adv-orn{color:#FFE1A8}
-.k2 .adv-orn,.k8 .adv-orn,.k14 .adv-orn,.k7 .adv-orn{color:#B3262E}
-.k2 .adv-lock,.k4 .adv-lock,.k7 .adv-lock,.k14 .adv-lock{color:#5A1016}
+.k2 .adv-orn,.k8 .adv-orn,.k14 .adv-orn,.k7 .adv-orn,.k18 .adv-orn{color:#B3262E}
+.k22 .adv-orn,.k22 .adv-lock{color:#123C59}
+.k2 .adv-lock,.k4 .adv-lock,.k7 .adv-lock,.k14 .adv-lock,.k18 .adv-lock{color:#5A1016}
 .k8 .adv-lock{color:#1C4E6B}
 
 /* --- Movimientos de la casilla: solo si está desbloqueada y sin abrir (en el editor se ven siempre) --- */
@@ -180,6 +212,18 @@
 .adv-door.open.a-explotar{z-index:5}
 .adv-door.open.a-explotar .adv-leaf{animation:adv-pop .65s cubic-bezier(.3,0,.6,1) forwards}
 @keyframes adv-pop{0%{transform:scale(1)}35%{transform:scale(.92)}55%{transform:scale(1.12);opacity:1}100%{transform:scale(1.8);opacity:0;filter:blur(4px)}}
+.adv-door.open.a-remolino .adv-leaf{animation:adv-swirl .75s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes adv-swirl{0%{transform:scale(1) rotate(0);opacity:1}100%{transform:scale(0) rotate(360deg);opacity:0}}
+.adv-door.open.a-cortina .adv-leaf{clip-path:inset(0 50% 0 50%);opacity:0}
+.adv-door.open.a-despegar{z-index:5}
+.adv-door.open.a-despegar .adv-leaf{transform-origin:top left;animation:adv-peel .85s cubic-bezier(.3,.1,.2,1) forwards}
+@keyframes adv-peel{0%{transform:none;opacity:1}35%{transform:rotate3d(1,-1,0,38deg) translate(-4px,-4px)}100%{transform:rotate3d(1,-1,0,115deg) translate(-18px,-36px);opacity:0}}
+.adv-door.open.a-rebote{z-index:5}
+.adv-door.open.a-rebote .adv-leaf{animation:adv-bounceout .75s cubic-bezier(.3,0,.4,1) forwards}
+@keyframes adv-bounceout{0%{transform:translateY(0) scale(1)}25%{transform:translateY(14%) scale(1.06,.92)}100%{transform:translateY(-150%) scale(.85);opacity:0}}
+.adv-door.open.a-zoom{z-index:5}
+.adv-door.open.a-zoom .adv-leaf{animation:adv-zoomout .65s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes adv-zoomout{0%{transform:scale(1);opacity:1}100%{transform:scale(2.1);opacity:0;filter:brightness(1.5) blur(6px)}}
 
 /* Estados */
 .adv-door.locked .adv-leaf{filter:saturate(.4) brightness(.6)}
@@ -562,3 +606,98 @@
 /* Botón de exportar vale */
 .adv-btn-vale{gap:8px;background:linear-gradient(135deg,#A61E2A,#C4303A);color:#FFF7EA;box-shadow:0 6px 16px rgba(166,30,42,.28)}
 .adv-btn-vale:hover{filter:brightness(1.06)}
+
+/* ================= NUEVAS SORPRESAS ================= */
+/* Zorro ártico */
+.adv-fox{animation:adv-fox 4.6s linear forwards}
+.adv-fox.rtl{animation-name:adv-fox-r}
+.adv-fox .hop{animation:adv-fhop .42s ease-in-out infinite alternate}
+.adv-fox svg{display:block;width:124px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))}
+.adv-fox.rtl svg{transform:scaleX(-1)}
+.adv-fox .ftail{transform-origin:42px 44px;animation:adv-ftail .42s ease-in-out infinite alternate}
+.adv-fox .fleg1{transform-origin:60px 58px;animation:adv-fleg .28s ease-in-out infinite alternate}
+.adv-fox .fleg2{transform-origin:68px 58px;animation:adv-fleg .28s ease-in-out infinite alternate-reverse}
+@keyframes adv-fox{from{transform:translate(-140px,calc(var(--H) - 86px))}to{transform:translate(calc(var(--W) + 20px),calc(var(--H) - 86px))}}
+@keyframes adv-fox-r{from{transform:translate(calc(var(--W) + 20px),calc(var(--H) - 86px))}to{transform:translate(-140px,calc(var(--H) - 86px))}}
+@keyframes adv-fhop{to{transform:translateY(-14px) rotate(-4deg)}}
+@keyframes adv-ftail{from{transform:rotate(-8deg)}to{transform:rotate(12deg)}}
+@keyframes adv-fleg{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+/* Bastón saltarín */
+.adv-cane{animation:adv-cane 5s linear forwards}
+.adv-cane.rtl{animation-name:adv-cane-r}
+.adv-cane .spin{animation:adv-cnbounce .65s ease-in-out infinite alternate}
+.adv-cane svg{display:block;width:64px;height:auto;filter:drop-shadow(0 6px 12px rgba(0,0,0,.3))}
+@keyframes adv-cane{from{transform:translate(-90px,var(--y))}to{transform:translate(calc(var(--W) + 30px),var(--y))}}
+@keyframes adv-cane-r{from{transform:translate(calc(var(--W) + 30px),var(--y))}to{transform:translate(-90px,var(--y))}}
+@keyframes adv-cnbounce{from{transform:translateY(0) rotate(-18deg)}to{transform:translateY(-34px) rotate(18deg)}}
+/* Tren navideño */
+.adv-train{animation:adv-train 7s linear forwards}
+.adv-train.rtl{animation-name:adv-train-r}
+.adv-train svg{display:block;width:176px;height:auto;filter:drop-shadow(0 6px 12px rgba(0,0,0,.35))}
+.adv-train.rtl svg{transform:scaleX(-1)}
+.adv-train .tsmoke circle{animation:adv-tsmoke 1.1s ease-out infinite}
+.adv-train .tsmoke circle:nth-child(2){animation-delay:-.35s}
+.adv-train .tsmoke circle:nth-child(3){animation-delay:-.7s}
+@keyframes adv-train{from{transform:translate(-195px,calc(var(--H) - 90px))}to{transform:translate(calc(var(--W) + 30px),calc(var(--H) - 90px))}}
+@keyframes adv-train-r{from{transform:translate(calc(var(--W) + 30px),calc(var(--H) - 90px))}to{transform:translate(-195px,calc(var(--H) - 90px))}}
+@keyframes adv-tsmoke{0%{transform:translate(0,4px) scale(.6);opacity:.9}100%{transform:translate(-24px,-22px) scale(1.4);opacity:0}}
+/* Taza voladora */
+.adv-mug{animation:adv-mug var(--t,8s) linear forwards}
+.adv-mug.rtl{animation-name:adv-mug-r}
+.adv-mug .bob{animation:adv-mbob 1.8s ease-in-out infinite alternate}
+.adv-mug svg{display:block;width:82px;height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3))}
+.adv-mug.rtl svg{transform:scaleX(-1)}
+.adv-mug .msteam path{animation:o-steam 1.8s ease-in-out infinite}
+@keyframes adv-mug{from{transform:translate(-100px,var(--y))}to{transform:translate(calc(var(--W) + 30px),calc(var(--y) - 24px))}}
+@keyframes adv-mug-r{from{transform:translate(calc(var(--W) + 30px),var(--y))}to{transform:translate(-100px,calc(var(--y) - 24px))}}
+@keyframes adv-mbob{from{transform:translateY(-8px) rotate(-5deg)}to{transform:translateY(8px) rotate(5deg)}}
+/* Copo gigante */
+.adv-flake{animation:adv-flake var(--t,8.5s) linear forwards}
+.adv-flake .fspin{animation:adv-fspin 6s linear infinite}
+.adv-flake svg{display:block;width:96px;height:auto;filter:drop-shadow(0 0 12px rgba(200,235,255,.8))}
+@keyframes adv-flake{from{transform:translate(var(--x),-115px)}to{transform:translate(var(--x),calc(var(--H) + 30px))}}
+@keyframes adv-fspin{to{transform:rotate(360deg)}}
+
+/* ================= NUEVAS ESCENAS AL ABRIR ================= */
+/* Campanas navideñas */
+.sc-campanas .cp-wrap{left:50px;top:64px;width:200px;animation:sc-md-in .7s cubic-bezier(.2,1.25,.4,1) both}
+.sc-campanas .cp-wrap svg{display:block;width:200px;height:180px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.45))}
+.sc-campanas .bell-l{transform-origin:72px 48px;animation:sc-belll .45s ease-in-out .65s 5 alternate}
+.sc-campanas .bell-r{transform-origin:128px 48px;animation:sc-bellr .45s ease-in-out .65s 5 alternate}
+@keyframes sc-belll{from{transform:rotate(0)}to{transform:rotate(14deg)}}
+@keyframes sc-bellr{from{transform:rotate(0)}to{transform:rotate(-14deg)}}
+.sc-campanas .cpw{left:0;right:0;top:260px;text-align:center;font-size:44px;animation:sc-pop .5s ease 1.05s forwards}
+.sc-campanas .cp-star,.sc-cascanueces .cp-star{width:16px;height:16px;opacity:0;animation:sc-mini 1.2s ease-out forwards;animation-delay:var(--d)}
+
+/* Chocolate caliente */
+.sc-chocolate .ch-wrap{left:60px;top:86px;width:180px;animation:sc-sg-in .75s cubic-bezier(.2,1.25,.4,1) both}
+.sc-chocolate .ch-wrap svg{display:block;width:180px;height:180px;filter:drop-shadow(0 16px 26px rgba(0,0,0,.45))}
+.sc-chocolate .ch-st path{animation:o-steam 1.8s ease-in-out infinite}
+.sc-chocolate .ch-st path:nth-child(2){animation-delay:-.6s}
+.sc-chocolate .ch-st path:nth-child(3){animation-delay:-1.2s}
+.sc-chocolate .ch-m1{animation:sc-mdrop .6s cubic-bezier(.2,1.3,.4,1) .8s both}
+.sc-chocolate .ch-m2{animation:sc-mdrop .6s cubic-bezier(.2,1.3,.4,1) 1.05s both}
+@keyframes sc-mdrop{from{transform:translateY(-110px) rotate(-25deg);opacity:0}to{transform:none;opacity:1}}
+.sc-chocolate .chw{left:0;right:0;top:24px;text-align:center;font-size:44px;animation:sc-pop .5s ease 1.25s forwards}
+
+/* Corona navideña */
+.sc-corona .cr-wrap{left:50px;top:52px;width:200px;animation:sc-crin .85s cubic-bezier(.2,1.25,.4,1) both}
+.sc-corona .cr-wrap svg{display:block;width:200px;height:200px;filter:drop-shadow(0 16px 26px rgba(0,0,0,.45))}
+@keyframes sc-crin{from{transform:scale(.2) rotate(-140deg);opacity:0}to{transform:none;opacity:1}}
+.sc-corona .wl circle{animation:adv-tw 1.1s ease-in-out infinite}
+.sc-corona .wl circle:nth-child(2n){animation-delay:-.55s}
+.sc-corona .crw{left:0;right:0;top:266px;text-align:center;font-size:42px;animation:sc-pop .5s ease 1.05s forwards}
+
+/* Cascanueces */
+.sc-cascanueces .nc-wrap{left:80px;top:64px;width:140px;animation:sc-walk .95s cubic-bezier(.3,.7,.4,1) both}
+.sc-cascanueces .nc-wrap svg{display:block;width:140px;height:220px;animation:sc-hop .22s ease-in-out 4 alternate;filter:drop-shadow(0 14px 24px rgba(0,0,0,.45))}
+.sc-cascanueces .nc-arm{transform-origin:104px 112px;animation:sc-ncsal .55s ease-in-out 1.05s 2 alternate}
+@keyframes sc-ncsal{to{transform:rotate(-58deg)}}
+.sc-cascanueces .ncw{left:0;right:0;top:12px;text-align:center;font-size:40px;animation:sc-pop .5s ease 1.15s forwards}
+
+/* Oso polar */
+.sc-oso .pb-wrap{left:60px;top:110px;width:180px;animation:sc-rise .75s cubic-bezier(.2,1.25,.4,1) both}
+.sc-oso .pb-wrap svg{display:block;width:180px;height:200px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.4))}
+.sc-oso .pb-paw{transform-origin:132px 146px;animation:adv-wave .45s ease-in-out .85s 4 alternate}
+.sc-oso .pbw{left:0;right:0;top:36px;text-align:center;font-size:44px;animation:sc-pop .5s ease 1.05s forwards}
+.sc-oso .mini{width:18px;height:18px;opacity:0;animation:sc-mini 1.3s ease-out forwards}

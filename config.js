@@ -1,4 +1,4 @@
-/* Contenido del calendario. Generado con editor.html el 8/12/2026, 10:36:46 */
+/* Contenido del calendario. Generado con editor.html el 8/12/2026, 11:09:14 */
 window.CALENDARIO = {
   "anio": 2026,
   "nombre": "Giuli",
@@ -62,7 +62,7 @@ window.CALENDARIO = {
     {
       "n": 15,
       "tam": "1x1",
-      "tono": "jersey",
+      "tono": "terciopelo",
       "tipo": "foto",
       "etiqueta": "",
       "titulo": "",
@@ -75,12 +75,12 @@ window.CALENDARIO = {
       "movimiento": "balanceo",
       "apertura": "bisagra",
       "efecto": "mezcla",
-      "escena": "muerdago"
+      "escena": "corona"
     },
     {
       "n": 12,
       "tam": "1x2",
-      "tono": "menta",
+      "tono": "cristal",
       "tipo": "regalo",
       "etiqueta": "",
       "titulo": "Cuando habras esta casilla, hazmelo saber. Te aseguro que será una sorpresa \"pop\"",
@@ -136,7 +136,7 @@ window.CALENDARIO = {
     {
       "n": 20,
       "tam": "1x1",
-      "tono": "verde",
+      "tono": "postal",
       "tipo": "regalo",
       "etiqueta": "",
       "titulo": "[Pista de dónde está escondido]",
@@ -190,7 +190,7 @@ window.CALENDARIO = {
     {
       "n": 11,
       "tam": "1x1",
-      "tono": "rojo",
+      "tono": "aurora",
       "tipo": "vale",
       "etiqueta": "",
       "titulo": "Steak Night",
@@ -204,12 +204,12 @@ window.CALENDARIO = {
       "apertura": "persiana",
       "efecto": "",
       "objeto": "steak",
-      "escena": "calcetin"
+      "escena": "oso"
     },
     {
       "n": 21,
       "tam": "1x2",
-      "tono": "verde",
+      "tono": "purpurina",
       "tipo": "mensaje",
       "etiqueta": "",
       "titulo": "",
@@ -226,7 +226,7 @@ window.CALENDARIO = {
     {
       "n": 22,
       "tam": "1x1",
-      "tono": "estrellada",
+      "tono": "galleta",
       "tipo": "foto",
       "etiqueta": "",
       "titulo": "",
@@ -262,7 +262,7 @@ window.CALENDARIO = {
     {
       "n": 14,
       "tam": "1x1",
-      "tono": "verde",
+      "tono": "lunares",
       "tipo": "cancion",
       "etiqueta": "La protagonista de todas mis canciones",
       "titulo": "",
@@ -273,7 +273,7 @@ window.CALENDARIO = {
       "enlace": "",
       "adorno": "estrella",
       "movimiento": "brillo",
-      "apertura": "deslizar",
+      "apertura": "rebote",
       "efecto": "",
       "cancion": {
         "audio": "audio/Vangoura - Un lugar para ti.mp3",
@@ -281,12 +281,13 @@ window.CALENDARIO = {
         "enlace": "https://open.spotify.com/track/6FGyQflR0MVPctkCM5WGmX?si=b18356d535084f0d",
         "titulo": "Un Lugar Para Ti",
         "artista": "Vangoura"
-      }
+      },
+      "escena": "cascanueces"
     },
     {
       "n": 19,
       "tam": "1x1",
-      "tono": "rojo",
+      "tono": "madera",
       "tipo": "invitacion",
       "etiqueta": "",
       "titulo": "[Plan: cena, paseo, escapada…]",
@@ -295,7 +296,7 @@ window.CALENDARIO = {
       "firma": "",
       "boton": "Acepto",
       "enlace": "",
-      "adorno": "",
+      "adorno": "acebo",
       "movimiento": "",
       "apertura": "",
       "efecto": ""
@@ -383,7 +384,7 @@ window.CALENDARIO = {
     {
       "n": 23,
       "tam": "1x1",
-      "tono": "noche",
+      "tono": "terciopelo",
       "tipo": "invitacion",
       "etiqueta": "",
       "titulo": "[Plan: cena, paseo, escapada…]",
@@ -411,10 +412,10 @@ window.CALENDARIO = {
       "enlace": "",
       "adorno": "estrella",
       "movimiento": "latido",
-      "apertura": "explotar",
+      "apertura": "remolino",
       "efecto": "estrellas",
       "objeto": "masaje",
-      "escena": "fuegos"
+      "escena": "chocolate"
     },
     {
       "n": 8,
@@ -444,7 +445,7 @@ window.CALENDARIO = {
     {
       "n": 13,
       "tam": "1x2",
-      "tono": "baston",
+      "tono": "fuego",
       "tipo": "vale",
       "etiqueta": "",
       "titulo": "Heladito",
@@ -463,7 +464,7 @@ window.CALENDARIO = {
     {
       "n": 17,
       "tam": "1x1",
-      "tono": "verde",
+      "tono": "cuadros",
       "tipo": "vale",
       "etiqueta": "",
       "titulo": "Açaí para a princesa",
@@ -496,7 +497,12 @@ window.CALENDARIO = {
     "muneco": true,
     "regalo": true,
     "reno": true,
-    "globo": true
+    "globo": true,
+    "zorro": true,
+    "baston": true,
+    "tren": true,
+    "taza": true,
+    "copo_gigante": true
   },
   "escena": "arbol",
   "idioma": "es",

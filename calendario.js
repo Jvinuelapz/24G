@@ -35,10 +35,18 @@
     oro: { cls: 'k7', nombre: 'Oro brillante', muestra: 'linear-gradient(135deg,#F8DB83,#D9A535 55%,#B07A22)', animado: true },
     escarcha: { cls: 'k8', nombre: 'Escarcha', muestra: 'linear-gradient(160deg,#EEF7FB,#BCDCEC)', animado: true },
     luces: { cls: 'k9', nombre: 'Bombillas', muestra: '#12243A', animado: true },
-    estrellada: { cls: 'k15', nombre: 'Noche estrellada', muestra: 'radial-gradient(circle,#FFE6A0 1px,transparent 1.5px) 0 0/7px 7px,#0F1E3A', animado: true }
+    estrellada: { cls: 'k15', nombre: 'Noche estrellada', muestra: 'radial-gradient(circle,#FFE6A0 1px,transparent 1.5px) 0 0/7px 7px,#0F1E3A', animado: true },
+    terciopelo: { cls: 'k16', nombre: 'Terciopelo burdeos', muestra: 'radial-gradient(circle at 30% 25%,#7A162B,#3A0812)' },
+    madera: { cls: 'k17', nombre: 'Madera cálida', muestra: 'repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 3px,transparent 3px 7px),linear-gradient(160deg,#7B4E2D,#4F2E17)' },
+    postal: { cls: 'k18', nombre: 'Postal vintage', muestra: 'linear-gradient(#F5EAD8,#F5EAD8) padding-box,repeating-linear-gradient(135deg,#C8302E 0 4px,#F5EAD8 4px 8px,#2B598A 8px 12px,#F5EAD8 12px 16px) border-box' },
+    lunares: { cls: 'k19', nombre: 'Lunares dorados', muestra: 'radial-gradient(circle,#F2C46D 1.6px,transparent 2px) 0 0/8px 8px,#153D34' },
+    aurora: { cls: 'k20', nombre: 'Aurora boreal', muestra: 'linear-gradient(135deg,#0B2239,#1E8E6E 50%,#6E4FD1)', animado: true },
+    fuego: { cls: 'k21', nombre: 'Brasas cálidas', muestra: 'radial-gradient(circle at 50% 90%,#F07828,#6E1E0F 65%,#2B0C09)', animado: true },
+    cristal: { cls: 'k22', nombre: 'Cristal helado', muestra: 'linear-gradient(135deg,#E2F3FC,#89C4E8 55%,#5C99C7)', animado: true },
+    purpurina: { cls: 'k23', nombre: 'Purpurina festiva', muestra: 'radial-gradient(circle,#FFE38E 1.2px,transparent 1.8px) 0 0/7px 7px,radial-gradient(circle,#FF8FB1 1px,transparent 1.6px) 3px 4px/7px 7px,#231438', animado: true }
   };
   var MOVIMIENTOS = { '': 'Quieta', balanceo: 'Balanceo', latido: 'Latido', flotar: 'Flotar', centelleo: 'Resplandor', brillo: 'Destello' };
-  var APERTURAS = { bisagra: 'Bisagra', voltear: 'Hacia arriba', persiana: 'Persiana', deslizar: 'Deslizar', barrido: 'Barrido', desvanecer: 'Desvanecer', caer: 'Caerse', explotar: 'Estallar' };
+  var APERTURAS = { bisagra: 'Bisagra', voltear: 'Hacia arriba', persiana: 'Persiana', deslizar: 'Deslizar', barrido: 'Barrido', desvanecer: 'Desvanecer', caer: 'Caerse', explotar: 'Estallar', remolino: 'Remolino', cortina: 'Cortina', despegar: 'Despegar', rebote: 'Rebote', zoom: 'Zoom' };
   var EFECTOS = { ninguno: 'Ninguno', confeti: 'Confeti', corazones: 'Corazones', estrellas: 'Estrellas', copos: 'Copos', mezcla: 'De todo' };
   var FONDOS = {
     nevada: { nombre: 'Noche nevada', muestra: 'linear-gradient(180deg,#0B1828 60%,#14294A)' },
@@ -70,7 +78,7 @@
       gateTexto: 'Escribe la contraseña para entrar. Cada intento fallido te da una pista.',
       contrasena: 'Contraseña', casi: 'Casi… prueba otra vez.', pista: 'Pista',
       muac: '¡Muac!', paraTi: '¡Para ti!', lleno: '¡Lleno de regalos!', carta: 'Para ti',
-      magia: '¡Magia!', sorpresa: '¡Sorpresa!', feliz: '¡Feliz día!', miau: '¡Miau!', besito: '¡Un besito!',
+      magia: '¡Magia!', sorpresa: '¡Sorpresa!', feliz: '¡Feliz día!', miau: '¡Miau!', besito: '¡Un besito!', tilin: '¡Tilín, tilín!', calentito: '¡Qué calentito!', navidad: '¡Feliz Navidad!', ordenes: '¡A sus órdenes!', abrazo: '¡Abrazo polar!',
       saltar: 'Toca para saltar'
     },
     en: {
@@ -85,7 +93,7 @@
       gateTexto: 'Type the password to come in. Every wrong guess gives you a hint.',
       contrasena: 'Password', casi: 'So close… try again.', pista: 'Hint',
       muac: 'Mwah!', paraTi: 'For you!', lleno: 'Full of presents!', carta: 'For you',
-      magia: 'Magic!', sorpresa: 'Surprise!', feliz: 'Happy day!', miau: 'Meow!', besito: 'A little kiss!',
+      magia: 'Magic!', sorpresa: 'Surprise!', feliz: 'Happy day!', miau: 'Meow!', besito: 'A little kiss!', tilin: 'Jingle, jingle!', calentito: 'So cosy!', navidad: 'Merry & bright!', ordenes: 'At your service!', abrazo: 'Bear hug!',
       saltar: 'Tap to skip'
     }
   };
@@ -488,7 +496,7 @@
   }
 
   /* ---------- Escenas al abrir ---------- */
-  var ESCENAS = { beso: 'Beso de Papá Noel', elfo: 'Elfo con regalo', calcetin: 'Calcetín de regalos', carta: 'Carta de amor', bola_nieve: 'Bola de nieve', fuegos: 'Fuegos artificiales', arbol: 'Árbol de Navidad', gatito: 'Gatito en caja', muerdago: 'Muérdago' };
+  var ESCENAS = { beso: 'Beso de Papá Noel', elfo: 'Elfo con regalo', calcetin: 'Calcetín de regalos', carta: 'Carta de amor', bola_nieve: 'Bola de nieve', fuegos: 'Fuegos artificiales', arbol: 'Árbol de Navidad', gatito: 'Gatito en caja', muerdago: 'Muérdago', campanas: 'Campanas navideñas', chocolate: 'Chocolate caliente', corona: 'Corona navideña', cascanueces: 'Cascanueces', oso: 'Oso polar' };
   var BOWSM = '<svg viewBox="0 0 36 18" aria-hidden="true"><path d="M18 14C13 2 3 1 4 9s10 5 14 5zM18 14c5-12 15-13 14-5s-10 5-14 5z" fill="#F2C46D"/><circle cx="18" cy="14" r="3.2" fill="#C99A3A"/></svg>';
   function regaloHTML(extra, estilo) {
     return '<div class="sc-gift ' + (extra || '') + '"' + (estilo ? ' style="' + estilo + '"' : '') + '><div class="bx"></div><div class="lid">' + BOWSM + '</div></div>';
@@ -577,6 +585,57 @@
     '<path d="M84 56 L70 84 M96 56 L110 84" stroke="#D7263D" stroke-width="6" stroke-linecap="round"/>' +
     '<circle cx="90" cy="54" r="7" fill="#B31B2E"/></svg>';
 
+  var CAMPANAS_SVG = '<svg viewBox="0 0 200 180" aria-hidden="true">' +
+    '<g class="bell-l"><path d="M72 48 C48 56, 36 86, 26 114 H104 C94 86, 88 58, 72 48 Z" fill="#F2C46D" stroke="#C28E2E" stroke-width="2.5"/>' +
+    '<ellipse cx="65" cy="114" rx="39" ry="9" fill="#D9A535"/><circle cx="65" cy="124" r="9" fill="#B57E20"/></g>' +
+    '<g class="bell-r"><path d="M128 48 C152 56, 164 86, 174 114 H96 C106 86, 112 58, 128 48 Z" fill="#F8DB83" stroke="#C28E2E" stroke-width="2.5"/>' +
+    '<ellipse cx="135" cy="114" rx="39" ry="9" fill="#D9A535"/><circle cx="135" cy="124" r="9" fill="#B57E20"/></g>' +
+    '<path d="M100 46 C76 22, 48 28, 58 48 C68 60, 88 52, 100 46 Z M100 46 C124 22, 152 28, 142 48 C132 60, 112 52, 100 46 Z" fill="#D7263D"/>' +
+    '<path d="M94 48 L80 80 M106 48 L120 80" stroke="#D7263D" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="46" r="8" fill="#A61E2A"/></svg>';
+  var CHOCO_SVG = '<svg viewBox="0 0 180 180" aria-hidden="true">' +
+    '<g class="ch-st" fill="none" stroke="#FFE3A3" stroke-width="3" stroke-linecap="round">' +
+    '<path d="M62 56 Q56 40 64 24"/><path d="M88 52 Q82 36 90 20"/><path d="M114 56 Q108 40 116 24"/></g>' +
+    '<path d="M132 82 H150 A18 18 0 0 1 150 118 H130" fill="none" stroke="#C8302E" stroke-width="11" stroke-linecap="round"/>' +
+    '<path d="M38 68 H138 L128 144 Q126 156 112 156 H64 Q50 156 48 144 Z" fill="#C8302E" stroke="#961D1C" stroke-width="2.5"/>' +
+    '<path d="M44 108 H132" stroke="#F4EAD6" stroke-width="10" stroke-dasharray="10 8"/>' +
+    '<ellipse cx="88" cy="68" rx="50" ry="12" fill="#5A301A" stroke="#F7F4EE" stroke-width="3.5"/>' +
+    '<g class="ch-m1"><rect x="60" y="54" width="22" height="16" rx="5" fill="#FFFDF8" stroke="#E5D8C5" stroke-width="1.5"/></g>' +
+    '<g class="ch-m2"><rect x="92" y="56" width="22" height="16" rx="5" fill="#FFFDF8" stroke="#E5D8C5" stroke-width="1.5"/></g></svg>';
+  var CORONA_SVG = '<svg viewBox="0 0 200 200" aria-hidden="true">' +
+    '<circle cx="100" cy="100" r="66" fill="none" stroke="#185C3D" stroke-width="32"/>' +
+    '<circle cx="100" cy="100" r="66" fill="none" stroke="#288B5D" stroke-width="22" stroke-dasharray="12 10"/>' +
+    '<circle cx="100" cy="100" r="66" fill="none" stroke="#F2C46D" stroke-width="3" stroke-dasharray="8 16"/>' +
+    '<g class="wl"><circle cx="100" cy="34" r="6.5" fill="#FFE082"/><circle cx="154" cy="64" r="6.5" fill="#E8475A"/><circle cx="164" cy="122" r="6.5" fill="#4FD1C5"/>' +
+    '<circle cx="128" cy="160" r="6.5" fill="#FFE082"/><circle cx="72" cy="160" r="6.5" fill="#E8475A"/><circle cx="36" cy="122" r="6.5" fill="#4FD1C5"/><circle cx="46" cy="64" r="6.5" fill="#FFE082"/></g>' +
+    '<path d="M100 156 C78 136, 54 142, 62 162 C70 174, 88 164, 100 156 Z M100 156 C122 136, 146 142, 138 162 C130 174, 112 164, 100 156 Z" fill="#D7263D"/>' +
+    '<path d="M94 160 L82 190 M106 160 L118 190" stroke="#D7263D" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="158" r="7" fill="#A61E2A"/></svg>';
+  var CASCANUECES_SVG = '<svg viewBox="0 0 140 220" aria-hidden="true">' +
+    '<rect x="44" y="14" width="52" height="44" rx="5" fill="#1B2533"/><rect x="38" y="52" width="64" height="8" rx="3" fill="#F2C46D"/><circle cx="70" cy="30" r="6" fill="#F2C46D"/>' +
+    '<rect x="48" y="60" width="44" height="38" rx="6" fill="#F6CBA9"/>' +
+    '<circle cx="59" cy="74" r="3.2" fill="#1B2533"/><circle cx="81" cy="74" r="3.2" fill="#1B2533"/>' +
+    '<circle cx="53" cy="82" r="4.5" fill="#F28A96" opacity=".65"/><circle cx="87" cy="82" r="4.5" fill="#F28A96" opacity=".65"/>' +
+    '<path d="M54 88 Q70 80 86 88" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>' +
+    '<path d="M54 94 H86 L70 118 Z" fill="#F7F4EE"/>' +
+    '<rect x="42" y="102" width="56" height="58" rx="6" fill="#C8302E"/>' +
+    '<path d="M46 116 H94 M46 130 H94 M46 144 H94" stroke="#F2C46D" stroke-width="4" stroke-linecap="round"/>' +
+    '<rect x="42" y="146" width="56" height="10" fill="#1B2533"/><rect x="63" y="144" width="14" height="14" rx="2" fill="none" stroke="#F2C46D" stroke-width="2.5"/>' +
+    '<g class="nc-arm"><rect x="96" y="106" width="16" height="44" rx="8" fill="#C8302E"/><circle cx="104" cy="150" r="7" fill="#F6CBA9"/></g>' +
+    '<rect x="28" y="106" width="16" height="44" rx="8" fill="#C8302E"/><circle cx="36" cy="150" r="7" fill="#F6CBA9"/>' +
+    '<rect x="48" y="160" width="18" height="36" fill="#1D4E89"/><rect x="74" y="160" width="18" height="36" fill="#1D4E89"/>' +
+    '<rect x="44" y="192" width="24" height="18" rx="4" fill="#1B2533"/><rect x="72" y="192" width="24" height="18" rx="4" fill="#1B2533"/></svg>';
+  var OSO_SVG = '<svg viewBox="0 0 180 200" aria-hidden="true">' +
+    '<circle cx="52" cy="46" r="16" fill="#F6FAFD" stroke="#CBDCE8" stroke-width="2"/><circle cx="52" cy="46" r="8" fill="#F3C6D0"/>' +
+    '<circle cx="128" cy="46" r="16" fill="#F6FAFD" stroke="#CBDCE8" stroke-width="2"/><circle cx="128" cy="46" r="8" fill="#F3C6D0"/>' +
+    '<ellipse cx="90" cy="160" rx="64" ry="52" fill="#F6FAFD" stroke="#CBDCE8" stroke-width="2"/>' +
+    '<circle cx="90" cy="86" r="48" fill="#F6FAFD" stroke="#CBDCE8" stroke-width="2"/>' +
+    '<ellipse cx="90" cy="98" rx="22" ry="16" fill="#FFFFFF"/>' +
+    '<circle cx="72" cy="78" r="4.5" fill="#1B2533"/><circle cx="108" cy="78" r="4.5" fill="#1B2533"/>' +
+    '<circle cx="62" cy="89" r="6" fill="#F497A9" opacity=".55"/><circle cx="118" cy="89" r="6" fill="#F497A9" opacity=".55"/>' +
+    '<ellipse cx="90" cy="92" rx="7.5" ry="5.5" fill="#1B2533"/><path d="M82 103 Q90 110 98 103" fill="none" stroke="#1B2533" stroke-width="2.4" stroke-linecap="round"/>' +
+    '<rect x="46" y="122" width="88" height="20" rx="10" fill="#D7263D"/><path d="M108 134 L124 172 L106 176 L96 138 Z" fill="#B81D31"/>' +
+    '<g class="pb-paw"><ellipse cx="146" cy="126" rx="18" ry="24" transform="rotate(24 146 126)" fill="#F6FAFD" stroke="#CBDCE8" stroke-width="2"/>' +
+    '<circle cx="146" cy="122" r="7" fill="#F3C6D0"/></g></svg>';
+
   function escenaHTML(tipo) {
     var h = '', i;
     var corazon = function (c) { return heart(44, c || '#E8475A'); };
@@ -627,10 +686,26 @@
         h = '<div class="md-wrap">' + MUERDAGO_SVG + '</div><div class="sc-word mdw">' + T.besito + '</div>';
         for (i = 0; i < 8; i++) h += '<div class="mini" style="left:142px;top:160px;--x:' + Math.round((Math.random() - .5) * 180) + 'px;--y:' + Math.round(30 + Math.random() * 110) + 'px;animation-delay:' + (.9 + i * .12).toFixed(2) + 's">' + heart(18, ['#E8475A', '#FF8FA3', '#FFC2CC'][i % 3]) + '</div>';
         return h;
+      case 'campanas':
+        h = '<div class="cp-wrap">' + CAMPANAS_SVG + '</div><div class="sc-word cpw">' + T.tilin + '</div>';
+        for (i = 0; i < 6; i++) h += '<div class="cp-star" style="left:142px;top:150px;--x:' + Math.round(Math.cos(i * 1.05) * 120) + 'px;--y:' + Math.round(Math.sin(i * 1.05) * 110) + 'px;--d:' + (.8 + i * .12).toFixed(2) + 's"><svg width="16" height="16" viewBox="0 0 24 24" fill="#F2C46D">' + STAR + '</svg></div>';
+        return h;
+      case 'chocolate':
+        return '<div class="ch-wrap">' + CHOCO_SVG + '</div><div class="sc-word chw">' + T.calentito + '</div>';
+      case 'corona':
+        return '<div class="cr-wrap">' + CORONA_SVG + '</div><div class="sc-word crw">' + T.navidad + '</div>';
+      case 'cascanueces':
+        h = '<div class="nc-wrap">' + CASCANUECES_SVG + '</div><div class="sc-word ncw">' + T.ordenes + '</div>';
+        for (i = 0; i < 6; i++) h += '<div class="cp-star" style="left:142px;top:140px;--x:' + Math.round(Math.cos(i * 1.1) * 125) + 'px;--y:' + Math.round(-30 - Math.random() * 110) + 'px;--d:' + (1.1 + i * .1).toFixed(2) + 's"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFE3A3">' + STAR + '</svg></div>';
+        return h;
+      case 'oso':
+        h = '<div class="pb-wrap">' + OSO_SVG + '</div><div class="sc-word pbw">' + T.abrazo + '</div>';
+        for (i = 0; i < 6; i++) h += '<div class="mini" style="left:142px;top:180px;--x:' + Math.round((Math.random() - .5) * 170) + 'px;--y:' + Math.round(-60 - Math.random() * 110) + 'px;animation-delay:' + (1.0 + i * .12).toFixed(2) + 's">' + heart(18, ['#E8475A', '#FF8FA3', '#FFC2CC'][i % 3]) + '</div>';
+        return h;
     }
     return '';
   }
-  var DURACION_ESCENA = { beso: 3000, elfo: 3300, calcetin: 3100, carta: 3100, bola_nieve: 3300, fuegos: 3100, arbol: 3300, gatito: 3200, muerdago: 3000 };
+  var DURACION_ESCENA = { beso: 3000, elfo: 3300, calcetin: 3100, carta: 3100, bola_nieve: 3300, fuegos: 3100, arbol: 3300, gatito: 3200, muerdago: 3000, campanas: 3000, chocolate: 3100, corona: 3100, cascanueces: 3200, oso: 3100 };
   function escena(root, tipo, alTerminar) {
     if (tipo === 'azar') { var ks = Object.keys(ESCENAS); tipo = ks[Math.floor(Math.random() * ks.length)]; }
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -765,6 +840,43 @@
     '<ellipse cx="25" cy="22" rx="6" ry="10" transform="rotate(-24 25 22)" fill="#FF9AA8" opacity=".45"/>' +
     '<circle cx="29" cy="14" r="2.2" fill="#FFF" opacity=".6"/></svg>';
 
+  var ZORRO = '<svg viewBox="0 0 130 76" aria-hidden="true">' +
+    '<g class="ftail"><path d="M36 46 C12 46, 4 30, 14 22 C24 14, 42 28, 44 42 Z" fill="#F5F8FB" stroke="#C5D5E4" stroke-width="1.4"/><path d="M14 22 C18 20, 24 22, 26 26 C20 28, 14 28, 14 22 Z" fill="#FFFFFF"/></g>' +
+    '<ellipse cx="66" cy="48" rx="28" ry="14" fill="#F5F8FB" stroke="#C5D5E4" stroke-width="1.4"/>' +
+    '<path class="fleg1" d="M48 58 L42 70 M76 58 L84 70" stroke="#DCE6F0" stroke-width="5" stroke-linecap="round"/>' +
+    '<path class="fleg2" d="M56 58 L62 70 M84 58 L92 68" stroke="#F5F8FB" stroke-width="5" stroke-linecap="round"/>' +
+    '<path d="M84 36 L90 16 L100 32 Z M96 34 L106 16 L108 36 Z" fill="#F5F8FB" stroke="#C5D5E4" stroke-width="1.4" stroke-linejoin="round"/>' +
+    '<circle cx="96" cy="38" r="14" fill="#F5F8FB" stroke="#C5D5E4" stroke-width="1.4"/>' +
+    '<path d="M106 38 L120 42 L106 46 Z" fill="#F5F8FB"/><circle cx="119" cy="42" r="2.6" fill="#1B2533"/>' +
+    '<circle cx="101" cy="36" r="2.2" fill="#1B2533"/></svg>';
+  var BASTON_SUR = '<svg viewBox="0 0 80 120" aria-hidden="true">' +
+    '<defs><pattern id="adv-ccst" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="14" height="7" fill="#FFFFFF"/><rect y="7" width="14" height="7" fill="#D7263D"/></pattern></defs>' +
+    '<path d="M26 42 C26 14, 62 14, 62 40 V106" fill="none" stroke="#B81D31" stroke-width="18" stroke-linecap="round"/>' +
+    '<path d="M26 42 C26 14, 62 14, 62 40 V106" fill="none" stroke="url(#adv-ccst)" stroke-width="14" stroke-linecap="round"/></svg>';
+  var TREN = '<svg viewBox="0 0 180 86" aria-hidden="true">' +
+    '<g class="tsmoke" fill="#FFFFFF" opacity=".85"><circle cx="146" cy="20" r="6"/><circle cx="134" cy="13" r="8"/><circle cx="118" cy="10" r="9"/></g>' +
+    '<rect x="14" y="34" width="44" height="32" rx="4" fill="#1C5A3F" stroke="#F2C46D" stroke-width="2"/>' +
+    '<rect x="22" y="22" width="14" height="12" rx="2" fill="#D7263D"/><rect x="38" y="24" width="14" height="10" rx="2" fill="#F2C46D"/>' +
+    '<path d="M58 58 H74" stroke="#F2C46D" stroke-width="3"/>' +
+    '<rect x="74" y="24" width="38" height="42" rx="4" fill="#C8302E" stroke="#F2C46D" stroke-width="2"/>' +
+    '<rect x="82" y="32" width="22" height="16" rx="2" fill="#FFE3A3"/>' +
+    '<rect x="110" y="36" width="46" height="30" rx="4" fill="#A61E2A" stroke="#F2C46D" stroke-width="2"/>' +
+    '<rect x="138" y="20" width="12" height="18" rx="2" fill="#1B2533"/><rect x="135" y="18" width="18" height="5" rx="2" fill="#F2C46D"/>' +
+    '<path d="M156 54 L170 66 H156 Z" fill="#F2C46D"/>' +
+    '<g class="twheel" fill="#1B2533" stroke="#F2C46D" stroke-width="2.5"><circle cx="28" cy="70" r="9"/><circle cx="48" cy="70" r="9"/><circle cx="92" cy="70" r="10"/><circle cx="124" cy="70" r="9"/><circle cx="146" cy="70" r="9"/></g></svg>';
+  var TAZA_SUR = '<svg viewBox="0 0 96 96" aria-hidden="true">' +
+    '<g class="msteam" fill="none" stroke="#FFE3A3" stroke-width="2.2" stroke-linecap="round"><path d="M36 32 Q32 22 38 14"/><path d="M50 30 Q46 20 52 12"/><path d="M64 32 Q60 22 66 14"/></g>' +
+    '<path d="M72 48 H82 A10 10 0 0 1 82 68 H70" fill="none" stroke="#D7263D" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M22 40 H74 L68 78 Q66 86 58 86 H38 Q30 86 28 78 Z" fill="#D7263D" stroke="#F4EAD6" stroke-width="2"/>' +
+    '<ellipse cx="48" cy="40" rx="26" ry="7" fill="#5A301A" stroke="#F7F4EE" stroke-width="2"/>' +
+    '<rect x="36" y="34" width="11" height="8" rx="3" fill="#FFFDF8"/><rect x="50" y="35" width="11" height="8" rx="3" fill="#FFFDF8"/>' +
+    '<path d="M48 68s-6-3.8-6-8a3.2 3.2 0 0 1 6-2A3.2 3.2 0 0 1 54 60c0 4.2-6 8-6 8z" fill="#FFE1A8"/></svg>';
+  var COPO_SUR = '<svg viewBox="0 0 100 100" aria-hidden="true">' +
+    '<g stroke="#E6F4FD" stroke-width="3.2" stroke-linecap="round" fill="none">' +
+    '<path d="M50 8 V92 M13.6 29 L86.4 71 M13.6 71 L86.4 29"/>' +
+    '<path d="M41 18 L50 26 L59 18 M41 82 L50 74 L59 82 M20 34 L30 38 L26 28 M74 72 L70 62 L80 66 M26 72 L30 62 L20 66 M80 34 L70 38 L74 28"/>' +
+    '<circle cx="50" cy="50" r="8" fill="#FFFFFF" stroke="#BFE2F7" stroke-width="2"/></g></svg>';
+
   function tamRaiz(root) { return { W: root.offsetWidth || 390, H: root.offsetHeight || 844 }; }
   function sorpresa(root, tipo) {
     if (root.querySelector('.adv-overlay, .adv-scene')) return;
@@ -831,6 +943,31 @@
         el.style.setProperty('--t', (7 + Math.random() * 2.5).toFixed(1) + 's');
         el.innerHTML = '<div class="drift">' + GLOBO + '</div>';
         dur = 10000; break;
+      case 'zorro':
+        el.className = 'adv-sur adv-fox' + (r < .5 ? ' rtl' : '');
+        el.innerHTML = '<div class="hop">' + ZORRO + '</div>';
+        dur = 4800; break;
+      case 'baston':
+        el.className = 'adv-sur adv-cane' + (r < .5 ? ' rtl' : '');
+        el.style.setProperty('--y', Math.round(s.H * (.22 + Math.random() * .42)) + 'px');
+        el.innerHTML = '<div class="spin">' + BASTON_SUR + '</div>';
+        dur = 5200; break;
+      case 'tren':
+        el.className = 'adv-sur adv-train' + (r < .5 ? ' rtl' : '');
+        el.innerHTML = TREN;
+        dur = 7200; break;
+      case 'taza':
+        el.className = 'adv-sur adv-mug' + (r < .5 ? ' rtl' : '');
+        el.style.setProperty('--y', Math.round(s.H * (.14 + Math.random() * .45)) + 'px');
+        el.style.setProperty('--t', (7 + Math.random() * 2.5).toFixed(1) + 's');
+        el.innerHTML = '<div class="bob">' + TAZA_SUR + '</div>';
+        dur = 10000; break;
+      case 'copo_gigante':
+        el.className = 'adv-sur adv-flake';
+        el.style.setProperty('--x', Math.round(24 + Math.random() * Math.max(40, s.W - 120)) + 'px');
+        el.style.setProperty('--t', (7.5 + Math.random() * 2.5).toFixed(1) + 's');
+        el.innerHTML = '<div class="fspin">' + COPO_SUR + '</div>';
+        dur = 10500; break;
       default: return;
     }
     root.appendChild(el);
@@ -840,7 +977,8 @@
   var SORPRESAS = {
     trineo: 'Papá Noel en trineo', bola: 'Bola de nieve gigante', galleta: 'Galleta traviesa', pinguino: 'Pingüino patinador',
     estrella: 'Estrella fugaz', buho: 'Búho mensajero', muneco: 'Muñeco de nieve', regalo: 'Regalo en paracaídas',
-    reno: 'Reno curioso', globo: 'Globo de corazón'
+    reno: 'Reno curioso', globo: 'Globo de corazón',
+    zorro: 'Zorro ártico', baston: 'Bastón saltarín', tren: 'Tren navideño', taza: 'Taza voladora', copo_gigante: 'Copo gigante'
   };
   function programarSorpresas(root, cfg) {
     var so = cfg.sorpresas || {};
