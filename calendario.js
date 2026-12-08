@@ -360,6 +360,37 @@
         '<rect x="26" y="48" width="68" height="50" rx="9" fill="#C9415E" stroke="#92263E" stroke-width="2.2"/>' +
         '<path d="M40 48 V98 M80 48 V98" stroke="#F2C46D" stroke-width="4"/>' +
         '<path d="M60 79s-7-4.5-7-9.5a3.8 3.8 0 0 1 7-2.4A3.8 3.8 0 0 1 67 69.5c0 5-7 9.5-7 9.5z" fill="#FFFDF8"/></g></svg>'
+    },
+    acai: {
+      nombre: 'Açaí bowl',
+      svg: '<svg viewBox="0 0 120 120" aria-hidden="true">' +
+        '<g class="o-spark" fill="#E6B24C"><path d="M20 36l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M98 32l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/></g>' +
+        '<g class="o-bob">' +
+        '<path d="M84 44 L96 18" stroke="#C99A5B" stroke-width="4.5" stroke-linecap="round"/>' +
+        '<path d="M22 62 H98 C96 90, 82 104, 60 104 C38 104, 24 90, 22 62 Z" fill="#F4EAD6" stroke="#C8B494" stroke-width="2.2"/>' +
+        '<path d="M42 102 H78" stroke="#C8B494" stroke-width="3" stroke-linecap="round"/>' +
+        '<ellipse cx="60" cy="62" rx="38" ry="14" fill="#5A256E" stroke="#3E174D" stroke-width="1.8"/>' +
+        '<ellipse cx="42" cy="60" rx="7" ry="4.5" fill="#F9E79F" stroke="#D4B85A" stroke-width="1.2"/>' +
+        '<ellipse cx="52" cy="56" rx="7" ry="4.5" fill="#F9E79F" stroke="#D4B85A" stroke-width="1.2"/>' +
+        '<ellipse cx="62" cy="55" rx="7" ry="4.5" fill="#F9E79F" stroke="#D4B85A" stroke-width="1.2"/>' +
+        '<path d="M68 58 C68 51, 79 51, 79 58 C79 64, 73.5 67, 73.5 67 C73.5 67, 68 64, 68 58 Z" fill="#E0354B"/>' +
+        '<path d="M71 53 L73.5 55 L76 53" fill="none" stroke="#3B8C5A" stroke-width="1.6" stroke-linecap="round"/>' +
+        '<circle cx="48" cy="67" r="4" fill="#2E407A"/><circle cx="56" cy="69" r="3.8" fill="#3B5299"/><circle cx="64" cy="67" r="4" fill="#2E407A"/>' +
+        '<g fill="#D9A35F"><circle cx="34" cy="64" r="2"/><circle cx="38" cy="68" r="1.8"/><circle cx="78" cy="65" r="2"/><circle cx="84" cy="62" r="1.8"/><circle cx="72" cy="69" r="1.7"/></g></g></svg>'
+    },
+    steak: {
+      nombre: 'Steak',
+      svg: '<svg viewBox="0 0 120 120" aria-hidden="true">' +
+        '<g class="o-steam" fill="none" stroke="#C99A5B" stroke-width="2.2" stroke-linecap="round">' +
+        '<path d="M42 46 Q38 36 44 26"/><path d="M60 40 Q56 30 62 20"/><path d="M78 46 Q74 36 80 26"/></g>' +
+        '<ellipse cx="60" cy="86" rx="48" ry="18" fill="#FFFFFF" stroke="#D5C7B2" stroke-width="2.2"/>' +
+        '<ellipse cx="60" cy="85" rx="36" ry="12" fill="#F5EFE5"/>' +
+        '<g class="o-bob">' +
+        '<path d="M26 76 C24 62, 40 54, 62 55 C84 56, 98 65, 95 79 C92 91, 74 95, 56 93 C38 91, 28 87, 26 76 Z" fill="#6E2E1E" stroke="#4A1C11" stroke-width="2"/>' +
+        '<path d="M29 73 C28 62, 42 56, 62 57 C81 58, 94 65, 91 76 C88 86, 72 89, 56 87 C40 85, 30 82, 29 73 Z" fill="#9E422B"/>' +
+        '<path d="M40 60 L48 84 M54 58 L62 86 M68 59 L76 85 M78 62 L84 80" stroke="#4A1C11" stroke-width="2.6" stroke-linecap="round" opacity=".75"/>' +
+        '<rect x="52" y="65" width="16" height="12" rx="3" transform="rotate(-8 60 71)" fill="#FCE588" stroke="#D4B04A" stroke-width="1.4"/>' +
+        '<path d="M68 64 Q76 58 84 56 M72 62 L73 56 M77 59 L81 63 M80 57 L81 52" fill="none" stroke="#3B8C5A" stroke-width="2" stroke-linecap="round"/></g></svg>'
     }
   };
 
