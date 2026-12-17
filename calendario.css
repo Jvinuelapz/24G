@@ -198,7 +198,7 @@
 .adv-door.open{animation:none}
 
 /* --- Animaciones al abrir --- */
-.adv-door.open .adv-leaf{pointer-events:none}
+.adv-door.open .adv-leaf,.adv-door.open .adv-leaf *{pointer-events:none!important}
 .a-voltear .adv-leaf{transform-origin:top center}
 .a-persiana,.a-deslizar{overflow:hidden}
 .adv-door.open.a-bisagra .adv-leaf{transform:rotateY(-112deg);box-shadow:8px 0 18px rgba(0,0,0,.45)}
@@ -209,22 +209,22 @@
 .adv-door.open.a-desvanecer .adv-leaf{opacity:0;transform:scale(1.25);filter:blur(8px)}
 .adv-door.open.a-caer{z-index:5}
 .adv-door.open.a-caer .adv-leaf{transform-origin:top left;animation:adv-caer 1s cubic-bezier(.5,0,.8,.6) forwards}
-@keyframes adv-caer{0%{transform:none}25%{transform:rotate(14deg)}40%{transform:rotate(9deg)}100%{transform:translateY(240%) rotate(38deg);opacity:0}}
+@keyframes adv-caer{0%{transform:none}25%{transform:rotate(14deg)}40%{transform:rotate(9deg)}100%{transform:translateY(240%) rotate(38deg);opacity:0;visibility:hidden}}
 .adv-door.open.a-explotar{z-index:5}
 .adv-door.open.a-explotar .adv-leaf{animation:adv-pop .65s cubic-bezier(.3,0,.6,1) forwards}
-@keyframes adv-pop{0%{transform:scale(1)}35%{transform:scale(.92)}55%{transform:scale(1.12);opacity:1}100%{transform:scale(1.8);opacity:0;filter:blur(4px)}}
+@keyframes adv-pop{0%{transform:scale(1)}35%{transform:scale(.92)}55%{transform:scale(1.12);opacity:1}100%{transform:scale(1.8);opacity:0;filter:blur(4px);visibility:hidden}}
 .adv-door.open.a-remolino .adv-leaf{animation:adv-swirl .75s cubic-bezier(.4,0,.2,1) forwards}
-@keyframes adv-swirl{0%{transform:scale(1) rotate(0);opacity:1}100%{transform:scale(0) rotate(360deg);opacity:0}}
+@keyframes adv-swirl{0%{transform:scale(1) rotate(0);opacity:1}100%{transform:scale(0) rotate(360deg);opacity:0;visibility:hidden}}
 .adv-door.open.a-cortina .adv-leaf{clip-path:inset(0 50% 0 50%);opacity:0}
 .adv-door.open.a-despegar{z-index:5}
 .adv-door.open.a-despegar .adv-leaf{transform-origin:top left;animation:adv-peel .85s cubic-bezier(.3,.1,.2,1) forwards}
-@keyframes adv-peel{0%{transform:none;opacity:1}35%{transform:rotate3d(1,-1,0,38deg) translate(-4px,-4px)}100%{transform:rotate3d(1,-1,0,115deg) translate(-18px,-36px);opacity:0}}
+@keyframes adv-peel{0%{transform:none;opacity:1}35%{transform:rotate3d(1,-1,0,38deg) translate(-4px,-4px)}100%{transform:rotate3d(1,-1,0,115deg) translate(-18px,-36px);opacity:0;visibility:hidden}}
 .adv-door.open.a-rebote{z-index:5}
 .adv-door.open.a-rebote .adv-leaf{animation:adv-bounceout .75s cubic-bezier(.3,0,.4,1) forwards}
-@keyframes adv-bounceout{0%{transform:translateY(0) scale(1)}25%{transform:translateY(14%) scale(1.06,.92)}100%{transform:translateY(-150%) scale(.85);opacity:0}}
+@keyframes adv-bounceout{0%{transform:translateY(0) scale(1)}25%{transform:translateY(14%) scale(1.06,.92)}100%{transform:translateY(-150%) scale(.85);opacity:0;visibility:hidden}}
 .adv-door.open.a-zoom{z-index:5}
 .adv-door.open.a-zoom .adv-leaf{animation:adv-zoomout .65s cubic-bezier(.2,.7,.3,1) forwards}
-@keyframes adv-zoomout{0%{transform:scale(1);opacity:1}100%{transform:scale(2.1);opacity:0;filter:brightness(1.5) blur(6px)}}
+@keyframes adv-zoomout{0%{transform:scale(1);opacity:1}100%{transform:scale(2.1);opacity:0;filter:brightness(1.5) blur(6px);visibility:hidden}}
 
 /* Estados */
 .adv-door.locked .adv-leaf{filter:saturate(.4) brightness(.6)}
