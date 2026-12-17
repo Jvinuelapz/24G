@@ -198,6 +198,7 @@
 .adv-door.open{animation:none}
 
 /* --- Animaciones al abrir --- */
+.adv-door.open .adv-leaf{pointer-events:none}
 .a-voltear .adv-leaf{transform-origin:top center}
 .a-persiana,.a-deslizar{overflow:hidden}
 .adv-door.open.a-bisagra .adv-leaf{transform:rotateY(-112deg);box-shadow:8px 0 18px rgba(0,0,0,.45)}
