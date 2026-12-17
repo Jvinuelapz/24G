@@ -53,7 +53,7 @@
       f_imagen: 'Imagen', h_imagen: 'Copia la foto dentro de la carpeta <code>fotos</code> con este mismo nombre.', choose: 'Elegir…', add_img: '+ Añadir imagen',
       f_objeto: 'Ilustración animada', h_objeto: 'Aparece animada dentro de la tarjeta al abrirla (ideal para vales y planes).',
       f_cancion: 'Canción', h_cancion: 'Muestra un vinilo giratorio con portada, reproductor MP3 o enlace a Spotify/YouTube.',
-      add_song: '+ Añadir canción', song_t: 'Título de la canción', song_a: 'Artista', song_cov: 'Portada del álbum', song_aud: 'Archivo de audio (MP3)', song_aud_h: 'Copia el MP3 dentro de la carpeta <code>audio</code>.', song_lnk: 'Enlace (Spotify, YouTube…)',
+      add_song: '+ Añadir canción', f_pdf: 'Archivo PDF (descargable)', h_pdf: 'Copia el PDF dentro de la carpeta <code>pdf</code> con este mismo nombre.', add_pdf: '+ Añadir PDF', song_t: 'Título de la canción', song_a: 'Artista', song_cov: 'Portada del álbum', song_aud: 'Archivo de audio (MP3)', song_aud_h: 'Copia el MP3 dentro de la carpeta <code>audio</code>.', song_lnk: 'Enlace (Spotify, YouTube…)',
       f_musica: 'Música navideña de fondo', mus_on: 'Música en bucle', mus_on_h: 'Suena en bucle con un botón arriba a la derecha para silenciarla.', mus_src: 'Tipo de música', mus_box: 'Cajita navideña (integrada)', mus_file: 'Archivo MP3 propio', mus_arch: 'Archivo de audio', mus_vol: 'Volumen',
       f_firma: 'Firma', h_firma: 'Si lo dejas vacío, se usa tu firma de «Portada».',
       f_boton: 'Texto del botón', h_boton: 'Vacío = sin botón.', no_button: 'Sin botón',
@@ -132,7 +132,7 @@
       f_imagen: 'Picture', h_imagen: 'Copy the photo into the <code>fotos</code> folder with this exact name.', choose: 'Choose…', add_img: '+ Add picture',
       f_objeto: 'Animated illustration', h_objeto: 'Shows an animated drawing inside the opened card (great for vouchers & treats).',
       f_cancion: 'Song', h_cancion: 'Shows a spinning vinyl with album art, MP3 player or Spotify/YouTube link.',
-      add_song: '+ Add song', song_t: 'Song title', song_a: 'Artist', song_cov: 'Album cover', song_aud: 'Audio file (MP3)', song_aud_h: 'Copy the MP3 into the <code>audio</code> folder.', song_lnk: 'Link (Spotify, YouTube…)',
+      add_song: '+ Add song', f_pdf: 'PDF file (downloadable)', h_pdf: 'Copy the PDF into the <code>pdf</code> folder with this exact name.', add_pdf: '+ Add PDF', song_t: 'Song title', song_a: 'Artist', song_cov: 'Album cover', song_aud: 'Audio file (MP3)', song_aud_h: 'Copy the MP3 into the <code>audio</code> folder.', song_lnk: 'Link (Spotify, YouTube…)',
       f_musica: 'Background Christmas music', mus_on: 'Looping music', mus_on_h: 'Plays in a loop with a mute button in the top-right corner.', mus_src: 'Music source', mus_box: 'Christmas music box (built-in)', mus_file: 'Custom MP3 file', mus_arch: 'Audio file', mus_vol: 'Volume',
       f_firma: 'Signature', h_firma: 'Leave it empty to use your signature from “Header”.',
       f_boton: 'Button text', h_boton: 'Empty = no button.', no_button: 'No button',
@@ -184,7 +184,7 @@
     aperturas: { bisagra: 'Hinge', voltear: 'Flip up', persiana: 'Roll up', deslizar: 'Slide', barrido: 'Wipe', desvanecer: 'Fade', caer: 'Fall off', explotar: 'Burst', remolino: 'Swirl', cortina: 'Curtain', despegar: 'Peel off', rebote: 'Bounce out', zoom: 'Zoom' },
     efectos: { ninguno: 'None', confeti: 'Confetti', corazones: 'Hearts', estrellas: 'Stars', copos: 'Snowflakes', mezcla: 'A bit of everything' },
     escenas: { ninguna: 'None', beso: 'Santa’s kiss', elfo: 'Elf with a present', calcetin: 'Stocking of presents', carta: 'Love letter', bola_nieve: 'Snow globe', fuegos: 'Fireworks', arbol: 'Christmas tree', gatito: 'Kitty in a box', muerdago: 'Mistletoe', campanas: 'Jingle bells', chocolate: 'Hot cocoa', corona: 'Holiday wreath', cascanueces: 'Nutcracker', oso: 'Polar bear', azar: 'Random' },
-    objetos: { '': 'None', matcha: 'Matcha', dulce: 'Sweet treat', pan: 'Fresh bread', croquetas: 'Croquetas', cafe: 'Coffee', cena: 'Dinner date', cine: 'Movie night', helado: 'Ice cream', vino: 'Wine & toast', flores: 'Flowers', masaje: 'Massage & spa', viaje: 'Getaway', acai: 'Açaí bowl', steak: 'Steak' },
+    objetos: { '': 'None', matcha: 'Matcha', dulce: 'Sweet treat', pan: 'Fresh bread', croquetas: 'Croquetas', cafe: 'Coffee', cena: 'Dinner date', cine: 'Movie night', helado: 'Ice cream', vino: 'Wine & toast', flores: 'Flowers', masaje: 'Massage & spa', viaje: 'Getaway', acai: 'Açaí bowl', steak: 'Steak', tarta: 'Cake' },
     fondos: { nevada: 'Snowy night', aurora: 'Northern lights', estrellas: 'Starry sky', bosque: 'Forest and moon', chimenea: 'By the fireplace', luces: 'String of lights', regalo: 'Wrapping paper' },
     tipografias: { clasica: 'Classic', manuscrita: 'Handwritten', moderna: 'Modern' },
     sorpresas: { trineo: 'Santa’s sleigh', bola: 'Giant snowball', galleta: 'Cheeky gingerbread man', pinguino: 'Sliding penguin', estrella: 'Shooting star', buho: 'Snowy owl', muneco: 'Snowman', regalo: 'Parachute gift', reno: 'Curious reindeer', globo: 'Heart balloon', zorro: 'Arctic fox', baston: 'Bouncing candy cane', tren: 'Christmas train', taza: 'Floating cocoa', copo_gigante: 'Giant snowflake' }
@@ -442,9 +442,15 @@
         '<div class="field"><label for="s-enlace">' + t('song_lnk') + '</label><input class="in" id="s-enlace" data-song="enlace" value="' + esc(c.enlace) + '" placeholder="https://open.spotify.com/track/…"></div>';
       h += grupo(t('f_cancion'), t('h_cancion'), sg);
     }
+    if (d.pdf) {
+      var pdfHtml = '<div class="row"><input class="in" id="f-pdf" data-f="pdf" value="' + esc(d.pdf) + '" placeholder="pdf/regalo-dia' + d.n + '.pdf"><button type="button" class="btn" data-act="elegirPdf">' + t('choose') + '</button></div>' +
+        '<input type="file" id="pdfFile" accept="application/pdf,.pdf" hidden>';
+      h += grupo(t('f_pdf'), t('h_pdf'), pdfHtml);
+    }
     var exBtns = '';
     if (tp !== 'foto' && !d.imagen) exBtns += '<button type="button" class="btn ghost" data-act="addImg">' + t('add_img') + '</button>';
     if (tp !== 'cancion' && !d.cancion) exBtns += '<button type="button" class="btn ghost" data-act="addSong">' + t('add_song') + '</button>';
+    if (!d.pdf) exBtns += '<button type="button" class="btn ghost" data-act="addPdf">' + t('add_pdf') + '</button>';
     if (exBtns) ex += '<div class="row" style="flex-wrap:wrap">' + exBtns + '</div>';
     h += grupo(t('f_extras'), '', ex);
     return h;
@@ -634,6 +640,8 @@
       case 'elegirCov': $('#covFile').click(); break;
       case 'elegirAud': $('#audFile').click(); break;
       case 'elegirBgm': $('#bgmFile').click(); break;
+      case 'addPdf': d.pdf = 'pdf/dia' + d.n + '.pdf'; cambio(true); break;
+      case 'elegirPdf': $('#pdfFile').click(); break;
       case 'addPista': cfg.pistas.push(''); cambio(true); var ins = insp.querySelectorAll('[data-pista]'); if (ins.length) ins[ins.length - 1].focus(); break;
       case 'probarEntrada': setModo('probar'); conClave = true; $('#conClave').checked = true; dibujar(); break;
       case 'mezclar':
@@ -701,6 +709,12 @@
       var f4 = el.files[0], r4 = 'audio/' + f4.name;
       imagenes[r4] = URL.createObjectURL(f4);
       cfg.musica.archivo = r4;
+      return cambio(true);
+    }
+    if (el.id === 'pdfFile' && el.files[0]) {
+      var f5 = el.files[0], r5 = 'pdf/' + f5.name;
+      imagenes[r5] = URL.createObjectURL(f5);
+      d.pdf = r5;
       return cambio(true);
     }
   });

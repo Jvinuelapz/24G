@@ -72,7 +72,7 @@
       faltan: function (f, d) { return 'Faltan ' + f + (f === 1 ? ' día' : ' días') + ' para Nochebuena · hoy toca el ' + d; },
       dia: function (n) { return 'Día ' + n; }, bloqueado: ', bloqueado',
       paciencia: function (n) { return 'Paciencia… se abre el ' + n + ' de diciembre'; },
-      cerrar: 'Cerrar', abrir: 'Abrir', etiquetas: { invitacion: 'Invitación', regalo: 'Hay un regalo escondido', vale: 'Vale canjeable', cancion: 'Nuestra canción' }, musicaOn: 'Silenciar música', musicaOff: 'Poner música', reproducir: 'Reproducir', pausar: 'Pausar', escucharEn: 'Escuchar canción', guardarVale: 'Guardar / Enviar vale', valePara: 'Para', valeDe: 'De', valePie: 'Válido cuando tú quieras ♥', valeListo: '¡Vale guardado!',
+      cerrar: 'Cerrar', abrir: 'Abrir', etiquetas: { invitacion: 'Invitación', regalo: 'Hay un regalo escondido', vale: 'Vale canjeable', cancion: 'Nuestra canción' }, musicaOn: 'Silenciar música', musicaOff: 'Poner música', reproducir: 'Reproducir', pausar: 'Pausar', escucharEn: 'Escuchar canción', guardarVale: 'Guardar / Enviar vale', valePara: 'Para', valeDe: 'De', valePie: 'Válido cuando tú quieras ♥', valeListo: '¡Vale guardado!', descargarPdf: 'Descargar PDF',
       fotoAqui: 'Aquí irá la foto', fotoDel: function (n) { return 'Foto del día ' + n; }, vacio: 'Todavía no hay nada en este día.',
       tituloDef: 'Para ti, {nombre}', gateTitulo: 'Este calendario tiene dueña',
       gateTexto: 'Escribe la contraseña para entrar. Cada intento fallido te da una pista.',
@@ -87,7 +87,7 @@
       faltan: function (f, d) { return f + (f === 1 ? ' day' : ' days') + ' to Christmas Eve · today is the ' + ord(d); },
       dia: function (n) { return 'Day ' + n; }, bloqueado: ', locked',
       paciencia: function (n) { return 'Patience… this one opens on ' + n + ' December'; },
-      cerrar: 'Close', abrir: 'Open', etiquetas: { invitacion: 'Invitation', regalo: 'There’s a hidden present', vale: 'Redeemable voucher', cancion: 'Our song' }, musicaOn: 'Mute music', musicaOff: 'Play music', reproducir: 'Play', pausar: 'Pause', escucharEn: 'Listen to song', guardarVale: 'Save / Send voucher', valePara: 'For', valeDe: 'From', valePie: 'Valid anytime you want ♥', valeListo: 'Voucher saved!',
+      cerrar: 'Close', abrir: 'Open', etiquetas: { invitacion: 'Invitation', regalo: 'There’s a hidden present', vale: 'Redeemable voucher', cancion: 'Our song' }, musicaOn: 'Mute music', musicaOff: 'Play music', reproducir: 'Play', pausar: 'Pause', escucharEn: 'Listen to song', guardarVale: 'Save / Send voucher', valePara: 'For', valeDe: 'From', valePie: 'Valid anytime you want ♥', valeListo: 'Voucher saved!', descargarPdf: 'Download PDF',
       fotoAqui: 'Your photo goes here', fotoDel: function (n) { return 'Photo for day ' + n; }, vacio: 'Nothing here yet.',
       tituloDef: 'For you, {nombre}', gateTitulo: 'This calendar belongs to someone special',
       gateTexto: 'Type the password to come in. Every wrong guess gives you a hint.',
@@ -399,6 +399,25 @@
         '<path d="M40 60 L48 84 M54 58 L62 86 M68 59 L76 85 M78 62 L84 80" stroke="#4A1C11" stroke-width="2.6" stroke-linecap="round" opacity=".75"/>' +
         '<rect x="52" y="65" width="16" height="12" rx="3" transform="rotate(-8 60 71)" fill="#FCE588" stroke="#D4B04A" stroke-width="1.4"/>' +
         '<path d="M68 64 Q76 58 84 56 M72 62 L73 56 M77 59 L81 63 M80 57 L81 52" fill="none" stroke="#3B8C5A" stroke-width="2" stroke-linecap="round"/></g></svg>'
+    },
+    tarta: {
+      nombre: 'Tarta',
+      svg: '<svg viewBox="0 0 120 120" aria-hidden="true">' +
+        '<g class="o-spark" fill="#E6B24C"><path d="M18 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M100 28l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/></g>' +
+        '<ellipse cx="60" cy="96" rx="46" ry="11" fill="#FFFFFF" stroke="#D5C7B2" stroke-width="2"/>' +
+        '<g class="o-bounce">' +
+        '<rect x="24" y="54" width="72" height="38" rx="9" fill="#F9E3C6" stroke="#D9A874" stroke-width="2"/>' +
+        '<path d="M24 72 H96" stroke="#F497A9" stroke-width="5" opacity=".75"/>' +
+        '<path d="M23 56 C23 46, 36 42, 60 42 C84 42, 97 46, 97 56 Q91 65 84 58 Q76 68 68 58 Q60 66 52 58 Q44 68 36 58 Q29 65 23 56 Z" fill="#FFF2F5" stroke="#E8B8C4" stroke-width="1.8"/>' +
+        '<circle cx="42" cy="44" r="6" fill="#FFD6DF"/><circle cx="60" cy="42" r="6.5" fill="#FFD6DF"/><circle cx="78" cy="44" r="6" fill="#FFD6DF"/>' +
+        '<path d="M60 44 C56 38, 52 33, 56 29 C58 27, 60 30, 60 30 C60 30, 62 27, 64 29 C68 33, 64 38, 60 44 Z" fill="#E8475A"/>' +
+        '<circle cx="42" cy="41" r="4.5" fill="#E0354B"/><circle cx="78" cy="41" r="4.5" fill="#E0354B"/>' +
+        '<rect x="49" y="51" width="5" height="2.4" rx="1.2" transform="rotate(-18 51 52)" fill="#4FD1C5"/>' +
+        '<rect x="68" y="50" width="5" height="2.4" rx="1.2" transform="rotate(24 70 51)" fill="#F2C46D"/>' +
+        '<rect x="33" y="52" width="5" height="2.4" rx="1.2" transform="rotate(15 35 53)" fill="#8E6CF0"/>' +
+        '<g class="o-sway"><path d="M78 36 L98 16" stroke="#B37A3E" stroke-width="4" stroke-linecap="round"/>' +
+        '<path d="M75 39 L81 33 L84 36 L78 42 Z" fill="#C4CEDB"/>' +
+        '<path d="M75 39 C70 40, 68 44, 71 45 C74 46, 78 43, 78 42 Z" fill="#E8475A"/></g></g></svg>'
     }
   };
 
@@ -456,11 +475,21 @@
     if (d.titulo) h += '<p class="adv-h">' + esc(d.titulo) + '</p>';
     if (d.texto) h += '<p class="adv-text">' + esc(d.texto) + '</p>';
     if (t === 'mensaje' && (d.firma || cfg.firma)) h += '<p class="adv-sign">— ' + esc(d.firma || cfg.firma) + '</p>';
+    if (d.pdf) {
+      var pdfSrc = resolver ? resolver(d.pdf) : d.pdf;
+      var pdfName = String(d.pdf).split('/').pop() || ('dia-' + d.n + '.pdf');
+      var pdfLbl = (!d.enlace && d.boton && t !== 'vale') ? d.boton : T.descargarPdf;
+      h += '<a class="adv-btn adv-btn-pdf" href="' + esc(pdfSrc) + '" download="' + esc(pdfName) + '" target="_blank" rel="noopener">' +
+        '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="M9 15l3 3 3-3"/></svg>' +
+        '<span>' + esc(pdfLbl) + '</span></a>';
+    }
     if (t === 'vale') {
       if (d.enlace) h += '<a class="adv-btn" href="' + esc(d.enlace) + '" target="_blank" rel="noopener">' + esc(d.boton || T.abrir) + '</a>';
       h += '<button type="button" class="adv-btn adv-btn-vale" data-vale><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>' + esc((!d.enlace && d.boton) ? d.boton : T.guardarVale) + '</span></button>';
-    } else if (d.enlace) h += '<a class="adv-btn" href="' + esc(d.enlace) + '" target="_blank" rel="noopener">' + esc(d.boton || T.abrir) + '</a>';
-    else if (d.boton) h += '<button type="button" class="adv-btn" data-close>' + esc(d.boton) + '</button>';
+    } else if (d.enlace) {
+      var isPdfLnk = /\.pdf(\?|$)/i.test(d.enlace);
+      h += '<a class="adv-btn" href="' + esc(d.enlace) + '"' + (isPdfLnk ? ' download' : '') + ' target="_blank" rel="noopener">' + esc(d.boton || T.abrir) + '</a>';
+    } else if (d.boton && !d.pdf) h += '<button type="button" class="adv-btn" data-close>' + esc(d.boton) + '</button>';
     if (!h) h = '<p class="adv-text" style="color:#8A8172">' + T.vacio + '</p>';
     return h;
   }
